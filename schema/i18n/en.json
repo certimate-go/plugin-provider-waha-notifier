@@ -1,0 +1,8 @@
+{
+  "plugin.waha.name": "WAHA",
+  "plugin.waha.description": "Send WhatsApp messages through WAHA.",
+  "plugin.waha.access.serverUrl": "Server URL",
+  "plugin.waha.access.apiKey": "API key",
+  "plugin.waha.access.session": "WhatsApp session",
+  "plugin.waha.access.chatId": "WhatsApp chat ID"
+}

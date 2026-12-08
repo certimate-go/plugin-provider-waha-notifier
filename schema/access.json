@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "waha",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.waha.access.serverUrl",
+        "required": true
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.waha.access.apiKey",
+        "secret": true
+      },
+      {
+        "name": "session",
+        "valueType": "text",
+        "labelKey": "plugin.waha.access.session",
+        "default": "default"
+      },
+      {
+        "name": "chatId",
+        "valueType": "text",
+        "labelKey": "plugin.waha.access.chatId",
+        "required": true
+      }
+    ]
+  }
+}

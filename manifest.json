@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "waha",
+  "binary": "waha.exe",
+  "capability": "notify",
+  "description": "Send WhatsApp messages through WAHA.",
+  "display_name_key": "plugin.waha.name",
+  "icon": "icon.png",
+  "protocol_version": 4,
+  "provider_type": "waha",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}
