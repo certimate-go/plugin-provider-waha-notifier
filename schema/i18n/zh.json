@@ -1,0 +1,8 @@
+{
+  "plugin.waha.name": "WAHA",
+  "plugin.waha.description": "通过 WAHA 发送 WhatsApp 消息。",
+  "plugin.waha.access.serverUrl": "服务器地址",
+  "plugin.waha.access.apiKey": "API 密钥",
+  "plugin.waha.access.session": "WhatsApp 会话",
+  "plugin.waha.access.chatId": "WhatsApp 聊天 ID"
+}
