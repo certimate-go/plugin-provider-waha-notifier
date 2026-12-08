@@ -1,0 +1,66 @@
+{
+  "provider_type": "waha",
+  "repository": "certimate-go/plugin-provider-waha-notifier",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "3e8094c470367ee5be3739055ac11f2c8324298e",
+  "build_run_id": "48040476583",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5853237,
+      "sha256": "7e0bbf65319d51ca88afb26b5dd84208695617ccabd3d5459992ef27e4ab2032"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5526389,
+      "sha256": "e0def9dba3299111e453922fb19e0b295ab46649a6a7975c2c6a5ca46a456811"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5863675,
+      "sha256": "8201bab8c82db92d3a8576541892514ba229d9a8a8576ad61226da01da3f8c0c"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5535377,
+      "sha256": "ac00e66a0946b40d1b9d26b6cca52cfd52629c5ad1f1aaddb27195f0a3936afd"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5271801,
+      "sha256": "d4109ddfd30771f0c39301cafbbab55f3d92197fc5fee73677c20c79f97a7e46"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5612504,
+      "sha256": "90727d0bf1a83111911d3d068c5f8d58f6c04d0a4cd88cbc96fba5e9a5d5800f"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5987633,
+      "sha256": "c9f23014afa3b65b927b965297b429df512c5123db4e447bd9bf4441d9a23991"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5367428,
+      "sha256": "5474a6212589ad72c78b3d1a2c1aa807e9b1366aae9c91092b9bcfc9f63682a8"
+    }
+  ]
+}
